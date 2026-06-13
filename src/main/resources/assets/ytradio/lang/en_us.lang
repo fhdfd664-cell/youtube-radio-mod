@@ -1,0 +1,18 @@
+item.ytradio.radio.name=Radio
+
+key.categories.ytradio=YouTube Radio
+key.ytradio.open=Open Radio
+
+gui.ytradio.title=YouTube Radio
+gui.ytradio.url_hint=Paste a YouTube link:
+gui.ytradio.play_url=Play link
+gui.ytradio.turn_on=Just turn on
+gui.ytradio.stop=Stop
+gui.ytradio.pause=Pause
+gui.ytradio.resume=Resume
+gui.ytradio.repeat=Repeat
+gui.ytradio.on=ON
+gui.ytradio.off=OFF
+gui.ytradio.volume=Volume
+gui.ytradio.station=Station
+gui.ytradio.status=Status

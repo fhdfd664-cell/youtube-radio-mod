@@ -1,0 +1,16 @@
+[
+{
+  "modid": "ytradio",
+  "name": "YouTube Radio",
+  "description": "Radio for Minecraft 1.12.2 that streams audio from YouTube through a relay server. Includes preset stations, volume/repeat controls, and removes the main menu music.",
+  "version": "1.0.0",
+  "mcversion": "1.12.2",
+  "url": "",
+  "updateUrl": "",
+  "authorList": ["Devin"],
+  "credits": "Built with Forge.",
+  "logoFile": "",
+  "screenshots": [],
+  "dependencies": []
+}
+]

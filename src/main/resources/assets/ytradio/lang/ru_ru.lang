@@ -1,0 +1,18 @@
+item.ytradio.radio.name=Радио
+
+key.categories.ytradio=YouTube Радио
+key.ytradio.open=Открыть радио
+
+gui.ytradio.title=YouTube Радио
+gui.ytradio.url_hint=Вставь ссылку YouTube:
+gui.ytradio.play_url=Играть ссылку
+gui.ytradio.turn_on=Просто включить
+gui.ytradio.stop=Стоп
+gui.ytradio.pause=Пауза
+gui.ytradio.resume=Продолжить
+gui.ytradio.repeat=Повтор
+gui.ytradio.on=ВКЛ
+gui.ytradio.off=ВЫКЛ
+gui.ytradio.volume=Громкость
+gui.ytradio.station=Станция
+gui.ytradio.status=Статус
